@@ -1,0 +1,48 @@
+body{
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #2563eb
+    );
+    min-height:100vh;
+    padding:30px;
+}
+
+.container{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.profile{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    object-position:top;
+    display:block;
+    margin:20px auto;
+    border:5px solid #2563eb;
+}
+
+h1{
+    text-align:center;
+}
+
+.subtitle{
+    text-align:center;
+    color:gray;
+}
+
+section{
+    margin-top:30px;
+}
+
+h2{
+    border-bottom:2px solid #ddd;
+    padding-bottom:10px;
+}
